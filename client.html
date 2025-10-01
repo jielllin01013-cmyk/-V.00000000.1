@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>POS 客戶端</title>
+  <link rel="stylesheet" href="client.css">
+</head>
+<body>
+  <h1>POS 客戶端 - 點餐</h1>
+  <form id="orderForm">
+    <h2>主菜 (20$)</h2>
+    <label><input type="checkbox" name="item" value="花椰菜"> 花椰菜</label>
+    <label><input type="checkbox" name="item" value="玉米"> 玉米</label>
+    <label><input type="checkbox" name="item" value="苦瓜"> 苦瓜</label>
+    <label><input type="checkbox" name="item" value="小白菜"> 小白菜</label>
+    <label><input type="checkbox" name="item" value="番茄"> 番茄</label>
+
+    <h2>副餐</h2>
+    <label><input type="checkbox" name="item" value="雞塊"> 雞塊</label>
+    <label><input type="checkbox" name="item" value="薯條"> 薯條</label>
+    <label><input type="checkbox" name="item" value="爆米花"> 爆米花</label>
+
+    <h2>飲料</h2>
+    <label><input type="checkbox" name="item" value="1個冰塊"> 1個冰塊</label>
+    <label><input type="checkbox" name="item" value="2個冰塊"> 2個冰塊</label>
+
+    <h2>加購</h2>
+    <label><input type="checkbox" name="item" value="三明治 (25$)"> 三明治 (25$)</label>
+    <label><input type="checkbox" name="item" value="餅乾 (15$)"> 餅乾 (15$)</label>
+    <label><input type="checkbox" name="item" value="礦泉水 (20$)"> 礦泉水 (20$)</label>
+    <label><input type="checkbox" name="item" value="雞蛋 (10$)"> 雞蛋 (10$)</label>
+    <label><input type="checkbox" name="item" value="魚罐頭 (35$)"> 魚罐頭 (35$)</label>
+
+    <h2>水果</h2>
+    <label><input type="checkbox" name="item" value="香蕉 (15$)"> 香蕉 (15$)</label>
+    <label><input type="checkbox" name="item" value="蘋果 (20$)"> 蘋果 (20$)</label>
+    <label><input type="checkbox" name="item" value="草莓 (25$)"> 草莓 (25$)</label>
+    <label><input type="checkbox" name="item" value="橘子 (18$)"> 橘子 (18$)</label>
+    <label><input type="checkbox" name="item" value="葡萄 (30$)"> 葡萄 (30$)</label>
+    <label><input type="checkbox" name="item" value="哈密瓜 (40$)"> 哈密瓜 (40$)</label>
+
+    <h2>甜點</h2>
+    <label><input type="checkbox" name="item" value="冰淇淋 (30$)"> 冰淇淋 (30$)</label>
+
+    <br><br>
+    <button type="submit">送出訂單</button>
+  </form>
+  <p id="message"></p>
+
+  <script src="client.js"></script>
+</body>
+</html>
